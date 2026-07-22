@@ -1,0 +1,28 @@
+Category,Mechanism,Gene(s),Protein / product,Antibiotics affected,Notes
+"β-lactamase (Class D, OXA)",Carbapenem hydrolysis (oxacillinase),blaOXA-23,OXA-23 carbapenemase,"Carbapenems, penicillins",Most prevalent CRAB determinant globally; plasmid/transposon-borne; often upregulated by upstream ISAba1
+"β-lactamase (Class D, OXA)",Carbapenem hydrolysis,blaOXA-24/40,OXA-24/40 carbapenemase,Carbapenems,Potent; Europe-predominant; plasmid or chromosomal
+"β-lactamase (Class D, OXA)",Carbapenem hydrolysis,blaOXA-58,OXA-58 carbapenemase,Carbapenems,Frequently plasmid-mediated; nosocomial outbreaks
+"β-lactamase (Class D, OXA)",Intrinsic oxacillinase,blaOXA-51-like (e.g. OXA-66),OXA-51-like,Carbapenems (when overexpressed),Chromosomal intrinsic marker of A. baumannii; confers resistance only when ISAba1-upregulated
+"β-lactamase (Class D, OXA)",Carbapenem hydrolysis,blaOXA-143 / blaOXA-235,OXA-143 / OXA-235,Carbapenems,Rarer acquired OXA carbapenemases
+"β-lactamase (Class B, MBL)",Zinc-dependent carbapenem hydrolysis,blaNDM(-1),NDM metallo-β-lactamase,"Carbapenems, most β-lactams","Not inhibited by classical/serine BLIs; needs Zn2+; emerging, still rare in A. baumannii"
+"β-lactamase (Class B, MBL)",Zinc-dependent hydrolysis,blaVIM / blaIMP,VIM / IMP metallo-β-lactamases,Carbapenems,Less common than OXA; not inhibited by sulbactam/tazobactam
+"β-lactamase (Class C, AmpC)",Cephalosporinase,blaADC,ADC (Acinetobacter-derived cephalosporinase),Cephalosporins,Intrinsic; ISAba1-driven overexpression raises cephalosporin MICs
+Efflux pump (RND),Active multidrug extrusion,adeABC (regulated by adeRS),AdeABC pump (AdeA/AdeB/AdeC),"Aminoglycosides, β-lactams, fluoroquinolones, tigecycline",Most strongly tied to MDR; overexpression via adeRS two-component mutations; linked to therapy failure
+Efflux pump (RND),Active extrusion,adeIJK,AdeIJK pump (AdeI/AdeJ/AdeK),"Chloramphenicol, tetracycline, fluoroquinolones, tigecycline",Intrinsic RND system
+Efflux pump (RND),Active extrusion,adeFGH (regulated by adeL),AdeFGH pump (AdeF/AdeG/AdeH),"Chloramphenicol, tigecycline, trimethoprim",Contributes to tigecycline resistance
+Efflux pump (MFS),Active extrusion,craA,CraA,Chloramphenicol,
+Efflux pump (MFS),Active extrusion,amvA,AmvA,"Disinfectants, dyes",
+Efflux pump (MATE),Active extrusion,abeM,AbeM,"Fluoroquinolones, gentamicin",
+Porin loss / OMP,Reduced influx,carO,CarO porin,Imipenem,Disruption/mutation lowers imipenem uptake → carbapenem resistance
+Porin loss / OMP,Reduced influx,omp33-36 (ompW-like),Omp33–36,"Carbapenems, cephalosporins",Downregulation reduces β-lactam/carbapenem influx
+Porin loss / OMP,Reduced influx,ompA,OmpA,β-lactams (minor),Adhesion/biofilm; minor permeability role
+Porin loss / OMP,Reduced influx,oprD-like,OprD-like,Carbapenems,Altered/downregulated; evidence in A. baumannii limited
+Target mutation (FQ),Reduced drug binding,gyrA (Ser83Leu),DNA gyrase subunit A,Fluoroquinolones,QRDR mutation; high-level resistance
+Target mutation (FQ),Reduced drug binding,parC (Ser80Leu),Topoisomerase IV subunit C,Fluoroquinolones,"QRDR mutation, usually with gyrA"
+Target mutation (FQ),Reduced drug binding,gyrB / parE,Gyrase B / Topo IV E,Fluoroquinolones,Rare high-MIC (>128 µg/mL) substitutions
+Plasmid FQ resistance,Target protection / drug modification,"qnrA, aac(6')-Ib-cr",Qnr / bifunctional AAC(6')-Ib-cr,Fluoroquinolones (+aminoglycosides),Amplify FQ resistance alongside QRDR mutations
+Colistin / LPS modification,Lipid A phosphoethanolamine addition,pmrCAB (mutations in pmrA/pmrB),PmrAB two-component system + PmrC (pEtN transferase),Colistin / polymyxins,Reduces net negative charge of LPS → lower polymyxin binding; most common colistin-R mechanism
+Colistin / LPS loss,Complete loss of LPS/lipid A,"lpxA, lpxC, lpxD",LpxA/LpxC/LpxD (lipid A biosynthesis),Colistin / polymyxins,Inactivating mutations abolish LPS target entirely
+Colistin (plasmid),pEtN transferase (mobile),mcr,MCR phosphoethanolamine transferase,Colistin / polymyxins,Plasmid-mediated; rare in A. baumannii
+Aminoglycoside resistance,16S rRNA methylation,armA (also rmtB),16S rRNA methyltransferase ArmA,All aminoglycosides,High-level pan-aminoglycoside resistance; frequently co-carried with blaOXA-23
+Aminoglycoside resistance,Enzymatic drug modification,"aph, aac, ant families (e.g. aphA6, aac(3), ant(2'')-Ia)",Aminoglycoside-modifying enzymes (APH/AAC/ANT),Aminoglycosides,Phosphorylation/acetylation/nucleotidylation of drug
