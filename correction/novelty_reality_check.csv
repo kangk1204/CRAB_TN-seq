@@ -1,0 +1,35 @@
+locus_tag,gene_name,product,in_suppB_327,in_suppC_245,paper_IPM,paper_SUL,paper_COL,paper_PB,paper_hit_in_our_priority
+ACX60_RS18565,ACX60_RS18565,AcrVA2 family anti-CRISPR protein,True,True,True,True,True,True,True
+ACX60_RS13210,ACX60_RS13210,5-formyltetrahydrofolate cyclo-ligase,True,True,False,True,True,True,True
+ACX60_RS18320,ACX60_RS18320,hypothetical protein,True,True,False,False,True,True,True
+ACX60_RS17735,ACX60_RS17735,phosphohexomutase domain-containing protein,True,True,False,True,True,True,True
+ACX60_RS15950,ACX60_RS15950,glycosyltransferase family 4 protein,True,True,False,True,True,True,True
+ACX60_RS18860,ACX60_RS18860,ATP-binding protein,True,True,False,False,True,True,True
+ACX60_RS03010,ACX60_RS03010,glycosyltransferase,True,True,False,False,True,True,True
+ACX60_RS03005,ACX60_RS03005,glycosyltransferase family 2 protein,True,True,False,False,True,True,True
+ACX60_RS02995,ACX60_RS02995,glycosyltransferase family protein,True,True,False,False,True,True,True
+ACX60_RS03015,ghy,glycosyl hydrolase Ghy,True,True,False,False,True,True,True
+ACX60_RS00475,ACX60_RS00475,hypothetical protein,True,True,False,False,False,True,True
+ACX60_RS16945,blhA,cell division protein BlhA,True,True,True,True,False,True,True
+ACX60_RS14460,apbC,iron-sulfur cluster carrier protein ApbC,True,True,False,False,True,True,True
+ACX60_RS16800,phoU,phosphate signaling complex protein PhoU,True,True,False,True,False,True,True
+ACX60_RS14635,bfmR,response regulator transcription factor BfmR,True,True,True,False,True,True,True
+ACX60_RS16235,lnt,apolipoprotein N-acyltransferase,True,True,False,True,True,True,True
+ACX60_RS16550,lpxO,lipid A hydroxylase LpxO,True,True,False,False,True,True,True
+ACX60_RS15945,lpxL,LpxL/LpxP family Kdo(2)-lipid IV(A) lauroyl/palmitoleoyl acyltransferase,True,True,False,False,True,True,True
+ACX60_RS03000,ACX60_RS03000,polysaccharide deacetylase family protein,True,True,False,False,True,True,True
+ACX60_RS17740,galE,UDP-glucose 4-epimerase GalE,True,True,False,False,True,True,True
+ACX60_RS06125,mrcB,penicillin-binding protein 1B,True,True,False,False,True,True,True
+ACX60_RS03825,adeK,multidrug efflux RND transporter outer membrane channel subunit AdeK,True,True,False,True,True,True,True
+ACX60_RS03830,adeJ,multidrug efflux RND transporter permease subunit AdeJ,True,True,False,True,False,False,True
+ACX60_RS16850,ftsW,putative lipid II flippase FtsW,True,True,False,False,False,False,False
+ACX60_RS13275,mrdA,penicillin-binding protein 2,True,True,False,True,False,True,True
+ACX60_RS18100,mpl,UDP-N-acetylmuramate:L-alanyl-gamma-D-glutamyl-meso-diaminopimelate ligase,True,True,False,True,True,True,True
+ACX60_RS13225,lon,endopeptidase La,True,True,False,False,False,True,True
+ACX60_RS03030,ACX60_RS03030,glycosyltransferase family 32 protein,True,True,False,False,True,True,True
+ACX60_RS17690,acnD,Fe/S-dependent 2-methylisocitrate dehydratase AcnD,True,True,False,True,True,True,True
+ACX60_RS00065,ACX60_RS00065,anhydro-N-acetylmuramic acid kinase,True,True,False,True,False,False,True
+ACX60_RS16805,abuO,multidrug efflux outer membrane protein AbuO,True,True,False,False,True,True,True
+ACX60_RS03410,ACX60_RS03410,efflux RND transporter permease subunit,True,True,False,False,False,True,True
+ACX60_RS10355,ACX60_RS10355,aminoglycoside phosphotransferase family protein,True,True,False,True,False,False,True
+ACX60_RS16915,ACX60_RS16915,S41 family peptidase,True,True,False,False,True,True,True

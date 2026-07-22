@@ -1,0 +1,7 @@
+query,n_datasets,의미
+AB5075 (전체 SRA),768,진짜 CR 균주 AB5075의 모든 공개 시퀀싱(WGS/RNA-seq/Tn-seq 등)
+AB5075 Tn-seq,43,6 BioProject / 43 runs (efetch runinfo 실측; esearch 레코드수는 41); 항생제-선택은 tobramycin(PRJNA397063)만
+A.b. carbapenem-resistant 전체,6982,CR 표현형/유전자 언급 A.baumannii 데이터 대량(대부분 WGS 임상 분리주)
+A.b. CR-키워드 + Tn-seq,82,실은 감수성 ATCC17978 + carbapenem 처리(Tufts/Geisinger); 우리가 이미 쓴 데이터
+A.b. CR + RNA-seq,596,"CR 균주 전사체 다수(기전 연구용, Tn-seq는 아님)"
+cefiderocol A.b.,219,신약 cefiderocol 관련; ST2 CRAB 기능유전체(spectrum.03804-25) 포함

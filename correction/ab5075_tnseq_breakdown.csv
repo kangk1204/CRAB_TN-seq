@@ -1,0 +1,7 @@
+bioproject,n_runs,strain,assay,condition,antibiotic_selection,new_this_survey
+PRJNA397063,15,AB5075 (CR),항생제-선택 Tn-seq,tobramycin (aminoglycoside),True,False
+PRJEB72546,9,AB5075 (CR),native Tn-seq (ISAba13),"H-NS 유전학, 항생제 없음",False,False
+PRJNA308505,8,AB5075-UW (CR),Tn-seq,표면 생존/건조(항생제 아님),False,False
+PRJNA876061,6,AB5075 (CR),RNA-seq (modulome),다양 조건 전사체(Tn-seq 아님),False,True
+PRJNA689806,4,AB5075 (CR),RNA-seq (cspC mutant),cspC 파괴 전사체(Tn-seq 아님),False,True
+PRJNA509432,1,AB5075 (CR),RNA-seq (arcA mutant),arcA 파괴 전사체(Tn-seq 아님),False,True
